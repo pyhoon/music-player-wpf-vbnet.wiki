@@ -9,9 +9,9 @@
 2. (Semi)Transparent form when lost focus at Desktop
 
 ## FAQ:
-1. How to change the player skin from blue to black?
-Open App.Config and find the following lines:
-<appSettings>
-    <add key="background" value="images/blue.jpg" />
-</appSettings>
-Change the value to "images/black.jpg"
+1. How to change the player skin from blue to black?  
+Open App.Config and find the following lines:  
+`<appSettings>`  
+`    <add key="background" value="images/blue.jpg" />`  
+`</appSettings>`  
+Change the value to "images/black.jpg"  
